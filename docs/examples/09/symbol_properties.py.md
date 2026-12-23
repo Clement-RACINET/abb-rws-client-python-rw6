@@ -3,6 +3,10 @@
 Source file: `symbol_properties.py`
 
 ```python
+# SPDX-FileCopyrightText: 2026 C. RACINET
+#
+# SPDX-License-Identifier: MIT
+
 from __future__ import annotations
 
 import asyncio

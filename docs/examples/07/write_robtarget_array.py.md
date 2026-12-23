@@ -4,6 +4,11 @@ Source file: `write_robtarget_array.py`
 
 ```python
 #!/usr/bin/env python3
+
+# SPDX-FileCopyrightText: 2026 C. RACINET
+#
+# SPDX-License-Identifier: MIT
+
 # examples/07/write_robtarget_array.py
 """Example 07 — Write an array of robtargets to a RAPID PERS variable.
 

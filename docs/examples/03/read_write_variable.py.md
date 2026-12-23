@@ -3,6 +3,10 @@
 Source file: `read_write_variable.py`
 
 ```python
+# SPDX-FileCopyrightText: 2026 C. RACINET
+#
+# SPDX-License-Identifier: MIT
+
 # examples/03/example_read_write_variable.py
 """Example 03 — Read and write a RAPID variable.
 

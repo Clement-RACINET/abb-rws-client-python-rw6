@@ -2,7 +2,11 @@
 
 Source file: `io_signal.py`
 
-````python
+```python
+# SPDX-FileCopyrightText: 2026 C. RACINET
+#
+# SPDX-License-Identifier: MIT
+
 # examples/05/example_io_signal.py
 """Example 05 — Read and write a virtual digital output signal (TEST_DO_RWS).
 
@@ -243,4 +247,4 @@ async def main() -> None:
 
 if __name__ == "__main__":
     asyncio.run(main())
-````
+```

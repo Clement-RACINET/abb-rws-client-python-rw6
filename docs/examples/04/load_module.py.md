@@ -3,6 +3,10 @@
 Source file: `load_module.py`
 
 ```python
+# SPDX-FileCopyrightText: 2026 C. RACINET
+#
+# SPDX-License-Identifier: MIT
+
 # examples/04/example_load_module.py
 """Example 04 — Load a RAPID module into a task at runtime.
 
