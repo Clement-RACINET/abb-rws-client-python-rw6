@@ -2,7 +2,11 @@
 
 Source file: `ping.py`
 
-````python
+```python
+# SPDX-FileCopyrightText: 2026 C. RACINET
+#
+# SPDX-License-Identifier: MIT
+
 # examples/01/example_ping.py
 """Example 01 — Ping: verify connectivity and read controller state.
 
@@ -109,4 +113,4 @@ async def main() -> None:
 
 if __name__ == "__main__":
     asyncio.run(main())
-````
+```

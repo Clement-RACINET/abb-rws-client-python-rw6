@@ -3,6 +3,10 @@
 Source file: `example_start_stop.py`
 
 ```python
+# SPDX-FileCopyrightText: 2026 C. RACINET
+#
+# SPDX-License-Identifier: MIT
+
 # examples/02/example_start_stop.py
 """Example 02 — Start and stop RAPID execution.
 
