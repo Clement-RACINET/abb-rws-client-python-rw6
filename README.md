@@ -13,16 +13,17 @@ SPDX-License-Identifier: MIT
 Read and write RAPID variables, start and stop program execution, handle mastership, access I/O signals and subscribe to controller events, all from `asyncio`.
 
 [![Pipeline](https://gitlab.com/robothub/abb-rws-client-python-rw6/badges/main/pipeline.svg)](https://gitlab.com/robothub/abb-rws-client-python-rw6/-/pipelines)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://gitlab.com/robothub/abb-rws-client-python-rw6/-/blob/main/LICENSE)
 [![REUSE compliant](https://img.shields.io/badge/REUSE-compliant-green.svg)](https://reuse.software/)
 [![Python 3.11](https://img.shields.io/badge/python-3.11-blue.svg)](https://www.python.org/)
 [![Docs](https://img.shields.io/badge/docs-online-blue.svg)](https://clement-racinet.github.io/abb-rws-client-python-rw6/)
+[![SWH](https://archive.softwareheritage.org/badge/origin/https://gitlab.com/robothub/abb-rws-client-python-rw6/)](https://archive.softwareheritage.org/browse/origin/?origin_url=https://gitlab.com/robothub/abb-rws-client-python-rw6)
 
 [Documentation](https://clement-racinet.github.io/abb-rws-client-python-rw6/) ·
-[Examples](./examples) ·
+[Examples](https://gitlab.com/robothub/abb-rws-client-python-rw6/-/tree/main/examples) ·
 [Report a bug](https://gitlab.com/robothub/abb-rws-client-python-rw6/-/issues) ·
 [Cite this software](#citation) ·
-[Version française](./README.fr.md)
+[Version française](https://gitlab.com/robothub/abb-rws-client-python-rw6/-/blob/main/README.fr.md)
 
 </div>
 
@@ -43,7 +44,7 @@ This library does that for you:
 - **RAPID-aware**: converts `num`, `bool`, `string`, arrays and `robtarget` to and from Python.
 - **Typed**: ships a `py.typed` marker.
 - **Tested**: 759 unit tests, 96 % coverage, linted with `ruff`.
-- **Open and reusable**: MIT license, [REUSE](https://reuse.software/) 3.3 compliant, archived on Software Heritage.
+- **Open and archived**: MIT license, [REUSE](https://reuse.software/) 3.3 compliant, archived on [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https://gitlab.com/robothub/abb-rws-client-python-rw6).
 
 ## Features
 
@@ -84,7 +85,7 @@ Options are read from environment variables, or from a `.env` file at the reposi
 
 ## Quick start
 
-Read and write RAPID variables (see [`examples/03`](./examples/03)):
+Read and write RAPID variables (see [example 03](https://gitlab.com/robothub/abb-rws-client-python-rw6/-/tree/main/examples/03)):
 
 ```python
 import asyncio
@@ -114,7 +115,7 @@ async def main() -> None:
 asyncio.run(main())
 ```
 
-Start a RAPID program and wait for it to finish (see [`examples/02`](./examples/02)):
+Start a RAPID program and wait for it to finish (see [example 02](https://gitlab.com/robothub/abb-rws-client-python-rw6/-/tree/main/examples/02)):
 
 ```python
 from abb_rws_client_python_rw6 import RWSClient
@@ -134,17 +135,17 @@ async def run_once() -> None:
 
 Each example is a runnable script. Most ship with the matching RAPID module (`.mod`) and a recorded `result.txt`.
 
-| #   | Folder                         | Topic                                     |
-| --- | ------------------------------ | ----------------------------------------- |
-| 01  | [`examples/01`](./examples/01) | Ping: controller state and operation mode |
-| 02  | [`examples/02`](./examples/02) | Start and stop RAPID execution            |
-| 03  | [`examples/03`](./examples/03) | Read and write RAPID variables            |
-| 04  | [`examples/04`](./examples/04) | Load a RAPID module                       |
-| 05  | [`examples/05`](./examples/05) | Read and write I/O signals                |
-| 06  | [`examples/06`](./examples/06) | Subscriptions                             |
-| 07  | [`examples/07`](./examples/07) | Write a `robtarget` array                 |
-| 08  | [`examples/08`](./examples/08) | Subscription priority                     |
-| 09  | [`examples/09`](./examples/09) | RAPID symbol properties                   |
+| #   | Folder                                                                                         | Topic                                     |
+| --- | ---------------------------------------------------------------------------------------------- | ----------------------------------------- |
+| 01  | [`examples/01`](https://gitlab.com/robothub/abb-rws-client-python-rw6/-/tree/main/examples/01) | Ping: controller state and operation mode |
+| 02  | [`examples/02`](https://gitlab.com/robothub/abb-rws-client-python-rw6/-/tree/main/examples/02) | Start and stop RAPID execution            |
+| 03  | [`examples/03`](https://gitlab.com/robothub/abb-rws-client-python-rw6/-/tree/main/examples/03) | Read and write RAPID variables            |
+| 04  | [`examples/04`](https://gitlab.com/robothub/abb-rws-client-python-rw6/-/tree/main/examples/04) | Load a RAPID module                       |
+| 05  | [`examples/05`](https://gitlab.com/robothub/abb-rws-client-python-rw6/-/tree/main/examples/05) | Read and write I/O signals                |
+| 06  | [`examples/06`](https://gitlab.com/robothub/abb-rws-client-python-rw6/-/tree/main/examples/06) | Subscriptions                             |
+| 07  | [`examples/07`](https://gitlab.com/robothub/abb-rws-client-python-rw6/-/tree/main/examples/07) | Write a `robtarget` array                 |
+| 08  | [`examples/08`](https://gitlab.com/robothub/abb-rws-client-python-rw6/-/tree/main/examples/08) | Subscription priority                     |
+| 09  | [`examples/09`](https://gitlab.com/robothub/abb-rws-client-python-rw6/-/tree/main/examples/09) | RAPID symbol properties                   |
 
 ```bash
 pixi run python examples/03/read_write_variable.py
@@ -194,13 +195,15 @@ pixi run format
 
 ## Citation
 
-If you use this software in your work, please cite it. The metadata is in [`CITATION.cff`](./CITATION.cff).
+If you use this software in your work, please cite it. The metadata is in [`CITATION.cff`](https://gitlab.com/robothub/abb-rws-client-python-rw6/-/blob/main/CITATION.cff).
 
-- **Software Heritage:** [`swh:1:dir:01f17118b76db8957ad2ee78d2291de4b4f44aab`](https://archive.softwareheritage.org/swh:1:dir:01f17118b76db8957ad2ee78d2291de4b4f44aab)
+[![SWH](https://archive.softwareheritage.org/badge/swh:1:dir:01f17118b76db8957ad2ee78d2291de4b4f44aab/)](https://archive.softwareheritage.org/swh:1:dir:01f17118b76db8957ad2ee78d2291de4b4f44aab;origin=https://gitlab.com/robothub/abb-rws-client-python-rw6;visit=swh:1:snp:fdfa86880269f1b2eadd3c5103dcd3bcc26bdbd7;anchor=swh:1:rev:27196536f19b30ee62b8fecc8139fe6623780fb9)
+
+- **Software Heritage identifier:** `swh:1:dir:01f17118b76db8957ad2ee78d2291de4b4f44aab`
 
 ## License
 
-Released under the [MIT License](./LICENSE). The project follows the [REUSE](https://reuse.software/) specification.
+Released under the [MIT License](https://gitlab.com/robothub/abb-rws-client-python-rw6/-/blob/main/LICENSE). The project follows the [REUSE](https://reuse.software/) specification.
 
 © 2026 C. RACINET
 
