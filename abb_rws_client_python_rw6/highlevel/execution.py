@@ -1,6 +1,6 @@
 # SPDX-FileCopyrightText: 2026 C. RACINET
 #
-# SPDX-License-Identifier: X11
+# SPDX-License-Identifier: MIT
 
 # abb_rws_client/highlevel/execution.py
 """High-level RAPID execution control for ABB RWS RobotWare 6.

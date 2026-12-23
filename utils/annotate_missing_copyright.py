@@ -2,7 +2,7 @@
 
 # SPDX-FileCopyrightText: 2026 C. RACINET
 #
-# SPDX-License-Identifier: X11
+# SPDX-License-Identifier: MIT
 
 """Script pour annoter uniquement les fichiers non couverts par reuse.toml."""
 

@@ -1,7 +1,7 @@
 # Copyright (C) 2026 C. RACINET
 # SPDX-FileCopyrightText: 2026 C. RACINET
 #
-# SPDX-License-Identifier: X11
+# SPDX-License-Identifier: MIT
 """Unit tests for abb_rws_client_python_rw6.highlevel.subscription.
 
 Author: C. RACINET

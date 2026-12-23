@@ -1,0 +1,329 @@
+{
+  "files": {
+    "abb_rws_client_python_rw6/__init__.py": {
+      "body_sha256": "354c40a9c0ce3f13ac03e32a9006a28bb233d76e4e17e1ddba1a3a41d33cd85e",
+      "created_at": "2026-12-23T10:34:52Z",
+      "file_id": "bf10c87d-7ab8-476e-a7cc-75e807e20517",
+      "history": [
+        {
+          "body_sha256": "354c40a9c0ce3f13ac03e32a9006a28bb233d76e4e17e1ddba1a3a41d33cd85e",
+          "generated_at": "2026-12-23T10:34:52Z",
+          "operation": "created",
+          "revision": 1,
+          "version": 1
+        }
+      ],
+      "path": "abb_rws_client_python_rw6/__init__.py",
+      "revision": 1,
+      "updated_at": "2026-12-23T10:34:52Z",
+      "version": 1
+    },
+    "abb_rws_client_python_rw6/core/__init__.py": {
+      "body_sha256": "91d64ce5f257b41505884ef4e2c97c463b515fecb72724a4f407edb1d60587d0",
+      "created_at": "2026-12-23T10:34:52Z",
+      "file_id": "ee0830ff-5452-4376-a9e2-34ef818de4b3",
+      "history": [
+        {
+          "body_sha256": "91d64ce5f257b41505884ef4e2c97c463b515fecb72724a4f407edb1d60587d0",
+          "generated_at": "2026-12-23T10:34:52Z",
+          "operation": "created",
+          "revision": 1,
+          "version": 1
+        }
+      ],
+      "path": "abb_rws_client_python_rw6/core/__init__.py",
+      "revision": 1,
+      "updated_at": "2026-12-23T10:34:52Z",
+      "version": 1
+    },
+    "abb_rws_client_python_rw6/highlevel/__init__.py": {
+      "body_sha256": "0775b1281740d96040722d093069280c79c82310c171c498ac70a057ac2676e0",
+      "created_at": "2026-12-23T10:34:52Z",
+      "file_id": "88705fbc-2179-4672-97e0-401410bfcf53",
+      "history": [
+        {
+          "body_sha256": "0775b1281740d96040722d093069280c79c82310c171c498ac70a057ac2676e0",
+          "generated_at": "2026-12-23T10:34:52Z",
+          "operation": "created",
+          "revision": 1,
+          "version": 1
+        }
+      ],
+      "path": "abb_rws_client_python_rw6/highlevel/__init__.py",
+      "revision": 1,
+      "updated_at": "2026-12-23T10:34:52Z",
+      "version": 1
+    },
+    "abb_rws_client_python_rw6/rws/__init__.py": {
+      "body_sha256": "a7127839c3b9e9069471b1261c2f34f9d2a26eed7174b01e851799f122cc46b9",
+      "created_at": "2026-12-23T10:34:52Z",
+      "file_id": "ca83cab9-8f4d-4968-9f93-60bd23110365",
+      "history": [
+        {
+          "body_sha256": "a7127839c3b9e9069471b1261c2f34f9d2a26eed7174b01e851799f122cc46b9",
+          "generated_at": "2026-12-23T10:34:52Z",
+          "operation": "created",
+          "revision": 1,
+          "version": 1
+        }
+      ],
+      "path": "abb_rws_client_python_rw6/rws/__init__.py",
+      "revision": 1,
+      "updated_at": "2026-12-23T10:34:52Z",
+      "version": 1
+    },
+    "abb_rws_client_python_rw6/rws/ctrl/__init__.py": {
+      "body_sha256": "bd1cea8a0f84133ee466302706111e07ca18371b01f6f7fb27a4f93437ded05b",
+      "created_at": "2026-12-23T10:34:52Z",
+      "file_id": "3512de89-4b5d-49fc-b14d-aa40c7290335",
+      "history": [
+        {
+          "body_sha256": "bd1cea8a0f84133ee466302706111e07ca18371b01f6f7fb27a4f93437ded05b",
+          "generated_at": "2026-12-23T10:34:52Z",
+          "operation": "created",
+          "revision": 1,
+          "version": 1
+        }
+      ],
+      "path": "abb_rws_client_python_rw6/rws/ctrl/__init__.py",
+      "revision": 1,
+      "updated_at": "2026-12-23T10:34:52Z",
+      "version": 1
+    },
+    "abb_rws_client_python_rw6/rws/iosystem/__init__.py": {
+      "body_sha256": "d563adc4c625fce6597add6cc0c80dd8dec5615575949b4a3a695811bce58cec",
+      "created_at": "2026-12-23T10:34:52Z",
+      "file_id": "72c64f6d-5869-476e-bcb8-83267edb892b",
+      "history": [
+        {
+          "body_sha256": "d563adc4c625fce6597add6cc0c80dd8dec5615575949b4a3a695811bce58cec",
+          "generated_at": "2026-12-23T10:34:52Z",
+          "operation": "created",
+          "revision": 1,
+          "version": 1
+        }
+      ],
+      "path": "abb_rws_client_python_rw6/rws/iosystem/__init__.py",
+      "revision": 1,
+      "updated_at": "2026-12-23T10:34:52Z",
+      "version": 1
+    },
+    "abb_rws_client_python_rw6/rws/rapid/__init__.py": {
+      "body_sha256": "e56c11276a2aa1cade4a9e924441f00282e3af809c80f5319397562387a8b379",
+      "created_at": "2026-12-23T10:34:52Z",
+      "file_id": "7c9c558f-f831-4cc8-b272-e590a4be55e6",
+      "history": [
+        {
+          "body_sha256": "e56c11276a2aa1cade4a9e924441f00282e3af809c80f5319397562387a8b379",
+          "generated_at": "2026-12-23T10:34:52Z",
+          "operation": "created",
+          "revision": 1,
+          "version": 1
+        }
+      ],
+      "path": "abb_rws_client_python_rw6/rws/rapid/__init__.py",
+      "revision": 1,
+      "updated_at": "2026-12-23T10:34:52Z",
+      "version": 1
+    },
+    "abb_rws_client_python_rw6/rws/rw/__init__.py": {
+      "body_sha256": "403ee2a956b70c801c9871564e8c1577405c17c16d43b757b252435782f5f76a",
+      "created_at": "2026-12-23T10:34:52Z",
+      "file_id": "5c3b84ab-a04e-44be-b289-521d5077440b",
+      "history": [
+        {
+          "body_sha256": "403ee2a956b70c801c9871564e8c1577405c17c16d43b757b252435782f5f76a",
+          "generated_at": "2026-12-23T10:34:52Z",
+          "operation": "created",
+          "revision": 1,
+          "version": 1
+        }
+      ],
+      "path": "abb_rws_client_python_rw6/rws/rw/__init__.py",
+      "revision": 1,
+      "updated_at": "2026-12-23T10:34:52Z",
+      "version": 1
+    },
+    "abb_rws_client_python_rw6/rws/users/__init__.py": {
+      "body_sha256": "9a725877c54971a257c64bb3244f4a0cbec6f07c25e59a2190175bbb7a1df9cc",
+      "created_at": "2026-12-23T10:34:52Z",
+      "file_id": "6718edbd-a0fa-4f0f-912c-5a020e1769eb",
+      "history": [
+        {
+          "body_sha256": "9a725877c54971a257c64bb3244f4a0cbec6f07c25e59a2190175bbb7a1df9cc",
+          "generated_at": "2026-12-23T10:34:52Z",
+          "operation": "created",
+          "revision": 1,
+          "version": 1
+        }
+      ],
+      "path": "abb_rws_client_python_rw6/rws/users/__init__.py",
+      "revision": 1,
+      "updated_at": "2026-12-23T10:34:52Z",
+      "version": 1
+    },
+    "tests/__init__.py": {
+      "body_sha256": "79dea218ed013361124b0f9610298e2f1905f25f693837595997dfda91b4a206",
+      "created_at": "2026-12-23T10:34:52Z",
+      "file_id": "6b5723de-1284-4482-a59c-3dca415b390e",
+      "history": [
+        {
+          "body_sha256": "79dea218ed013361124b0f9610298e2f1905f25f693837595997dfda91b4a206",
+          "generated_at": "2026-12-23T10:34:52Z",
+          "operation": "created",
+          "revision": 1,
+          "version": 1
+        }
+      ],
+      "path": "tests/__init__.py",
+      "revision": 1,
+      "updated_at": "2026-12-23T10:34:52Z",
+      "version": 1
+    },
+    "tests/core/__init__.py": {
+      "body_sha256": "5b6dd60312b50afe0288be105ae090af0abc09328ab296b42853e44e14095228",
+      "created_at": "2026-12-23T10:34:52Z",
+      "file_id": "860922ed-38fd-4f6c-ae4b-ca60457d55b2",
+      "history": [
+        {
+          "body_sha256": "5b6dd60312b50afe0288be105ae090af0abc09328ab296b42853e44e14095228",
+          "generated_at": "2026-12-23T10:34:52Z",
+          "operation": "created",
+          "revision": 1,
+          "version": 1
+        }
+      ],
+      "path": "tests/core/__init__.py",
+      "revision": 1,
+      "updated_at": "2026-12-23T10:34:52Z",
+      "version": 1
+    },
+    "tests/highlevel/__init__.py": {
+      "body_sha256": "88418c257afd395b61cfc083d5a857c5fc374e2f18f83f368c1948e2daf47192",
+      "created_at": "2026-12-23T10:34:52Z",
+      "file_id": "a55c7336-218e-402a-ac6b-0f492898cef8",
+      "history": [
+        {
+          "body_sha256": "88418c257afd395b61cfc083d5a857c5fc374e2f18f83f368c1948e2daf47192",
+          "generated_at": "2026-12-23T10:34:52Z",
+          "operation": "created",
+          "revision": 1,
+          "version": 1
+        }
+      ],
+      "path": "tests/highlevel/__init__.py",
+      "revision": 1,
+      "updated_at": "2026-12-23T10:34:52Z",
+      "version": 1
+    },
+    "tests/rws/__init__.py": {
+      "body_sha256": "eb417fc821863d53cce440d24efd9195f8ae1d0cc992390c1c1fb89f19219f73",
+      "created_at": "2026-12-23T10:34:52Z",
+      "file_id": "8bb0e7d5-6495-4af3-925f-bfe89ae27547",
+      "history": [
+        {
+          "body_sha256": "eb417fc821863d53cce440d24efd9195f8ae1d0cc992390c1c1fb89f19219f73",
+          "generated_at": "2026-12-23T10:34:52Z",
+          "operation": "created",
+          "revision": 1,
+          "version": 1
+        }
+      ],
+      "path": "tests/rws/__init__.py",
+      "revision": 1,
+      "updated_at": "2026-12-23T10:34:52Z",
+      "version": 1
+    },
+    "tests/rws/ctrl/__init__.py": {
+      "body_sha256": "7d40265e0c4e511393be743a2124fc375cb81a2ae388bb9424a05b4e824c4231",
+      "created_at": "2026-12-23T10:34:52Z",
+      "file_id": "a2959640-8da7-4d4d-a5d6-fad9520c1ef3",
+      "history": [
+        {
+          "body_sha256": "7d40265e0c4e511393be743a2124fc375cb81a2ae388bb9424a05b4e824c4231",
+          "generated_at": "2026-12-23T10:34:52Z",
+          "operation": "created",
+          "revision": 1,
+          "version": 1
+        }
+      ],
+      "path": "tests/rws/ctrl/__init__.py",
+      "revision": 1,
+      "updated_at": "2026-12-23T10:34:52Z",
+      "version": 1
+    },
+    "tests/rws/iosystem/__init__.py": {
+      "body_sha256": "d620d5cd2100b3b174139a14997d58ec41c18b86e8fd23252932ec562e132b07",
+      "created_at": "2026-12-23T10:34:52Z",
+      "file_id": "c39cbe4e-402f-49c2-9042-520fdf8362b8",
+      "history": [
+        {
+          "body_sha256": "d620d5cd2100b3b174139a14997d58ec41c18b86e8fd23252932ec562e132b07",
+          "generated_at": "2026-12-23T10:34:52Z",
+          "operation": "created",
+          "revision": 1,
+          "version": 1
+        }
+      ],
+      "path": "tests/rws/iosystem/__init__.py",
+      "revision": 1,
+      "updated_at": "2026-12-23T10:34:52Z",
+      "version": 1
+    },
+    "tests/rws/rapid/__init__.py": {
+      "body_sha256": "a3c49845303b81e831c92b30d6fd52946dc5fd536514dabcbf72ef3c66374b23",
+      "created_at": "2026-12-23T10:34:52Z",
+      "file_id": "ce6ec51e-fd4d-4ae2-8be4-5168c6135754",
+      "history": [
+        {
+          "body_sha256": "a3c49845303b81e831c92b30d6fd52946dc5fd536514dabcbf72ef3c66374b23",
+          "generated_at": "2026-12-23T10:34:52Z",
+          "operation": "created",
+          "revision": 1,
+          "version": 1
+        }
+      ],
+      "path": "tests/rws/rapid/__init__.py",
+      "revision": 1,
+      "updated_at": "2026-12-23T10:34:52Z",
+      "version": 1
+    },
+    "tests/rws/rw/__init__.py": {
+      "body_sha256": "8ebb4a4df67a3bb39d003a2ab5554c51e06ac896c1ffaa0681b3c174a71f0651",
+      "created_at": "2026-12-23T10:34:52Z",
+      "file_id": "bcf5d597-48ae-4160-a2f6-4946ac38a501",
+      "history": [
+        {
+          "body_sha256": "8ebb4a4df67a3bb39d003a2ab5554c51e06ac896c1ffaa0681b3c174a71f0651",
+          "generated_at": "2026-12-23T10:34:52Z",
+          "operation": "created",
+          "revision": 1,
+          "version": 1
+        }
+      ],
+      "path": "tests/rws/rw/__init__.py",
+      "revision": 1,
+      "updated_at": "2026-12-23T10:34:52Z",
+      "version": 1
+    },
+    "tests/rws/users/__init__.py": {
+      "body_sha256": "d1c2eda9d4ef7428e2da8b6a3b05093bfc6195ba471ca4fa36cd2fb1e84c7c55",
+      "created_at": "2026-12-23T10:34:52Z",
+      "file_id": "b8a2b4a2-5d35-4d6e-9284-1fce99d9fb59",
+      "history": [
+        {
+          "body_sha256": "d1c2eda9d4ef7428e2da8b6a3b05093bfc6195ba471ca4fa36cd2fb1e84c7c55",
+          "generated_at": "2026-12-23T10:34:52Z",
+          "operation": "created",
+          "revision": 1,
+          "version": 1
+        }
+      ],
+      "path": "tests/rws/users/__init__.py",
+      "revision": 1,
+      "updated_at": "2026-12-23T10:34:52Z",
+      "version": 1
+    }
+  },
+  "format_version": 1
+}

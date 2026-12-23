@@ -2,7 +2,7 @@
 
 # SPDX-FileCopyrightText: 2026 C. RACINET
 #
-# SPDX-License-Identifier: X11
+# SPDX-License-Identifier: MIT
 
 # examples/06/subscription.py
 """Example 06 — RWS WebSocket subscription on two RAPID PERS variables.

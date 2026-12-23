@@ -1,6 +1,6 @@
 # SPDX-FileCopyrightText: 2026 C. RACINET
 #
-# SPDX-License-Identifier: X11
+# SPDX-License-Identifier: MIT
 
 # abb_rws_client/highlevel/variables.py
 """High-level RAPID variable read/write for ABB RWS RobotWare 6.

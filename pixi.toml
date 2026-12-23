@@ -1,10 +1,9 @@
 # SPDX-FileCopyrightText: 2026 C. RACINET
 #
-# SPDX-License-Identifier: X11
+# SPDX-License-Identifier: MIT
 
 [workspace]
 name = "abb_rws_client_python_rw6"
-version = "1.0.0"
 description = "Python client for ABB Robot Web Services (RobotWare 6)"
 channels = ["conda-forge"]
 platforms = ["linux-64", "win-64", "osx-arm64"]

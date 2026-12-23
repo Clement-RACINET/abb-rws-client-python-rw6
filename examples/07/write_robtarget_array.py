@@ -2,7 +2,7 @@
 
 # SPDX-FileCopyrightText: 2026 C. RACINET
 #
-# SPDX-License-Identifier: X11
+# SPDX-License-Identifier: MIT
 
 # examples/07/write_robtarget_array.py
 """Example 07 — Write an array of robtargets to a RAPID PERS variable.
