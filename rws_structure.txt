@@ -75,41 +75,62 @@ abb-rws-client-python-rw6
 │   │   ├── ExampleStartStop.pgf
 │   │   └── result.txt
 │   ├── 03
-│   │   ├── 03_read_write_variable.py
+│   │   ├── read_write_variable.py
 │   │   ├── ReadWriteVariable.mod
 │   │   ├── ReadWriteVariable.pgf
 │   │   └── result.txt
 │   ├── 04
-│   │   ├── 04_load_module.py
+│   │   ├── load_module.py
 │   │   ├── LoadModule.mod
 │   │   ├── LoadModule.pgf
 │   │   └── result.txt
 │   ├── 05
-│   │   ├── 05_io_signal.py
+│   │   ├── io_signal.py
 │   │   ├── IOSignal.mod
 │   │   ├── IOSignal.pgf
 │   │   └── result.txt
 │   ├── 06
+│   │   ├── result.txt
 │   │   ├── Subscription.mod
 │   │   ├── Subscription.pgf
 │   │   └── subscription.py
-│   └── 07
+│   ├── 07
+│   │   ├── result.txt
+│   │   ├── RobtargetArray.mod
+│   │   ├── RobtargetArray.pgf
+│   │   └── write_robtarget_array.py
+│   ├── 08
+│   │   ├── result.txt
+│   │   ├── subscription_priority.py
+│   │   ├── SubscriptionPriority.mod
+│   │   └── SubscriptionPriority.pgf
+│   └── 09
 │       ├── result.txt
-│       ├── RobtargetArray.mod
-│       ├── RobtargetArray.pgf
-│       └── write_robtarget_array.py
+│       ├── symbol_properties.py
+│       ├── SymbolPropertiesTest.mod
+│       └── SymbolPropertiesTest.pgf
+├── LICENSES
+│   └── MIT.txt
 ├── pictures
 │   ├── logo_abb
-│   │   └── 6620926e3c8df-ABB.svg
+│   │   ├── 6620926e3c8df-ABB.svg
+│   │   └── 6620926e3c8df-ABB.svg.license
 │   ├── logo_python
-│   │   └── python-icon.svg
+│   │   ├── python-icon.svg
+│   │   └── python-icon.svg.license
 │   ├── logo_robot
-│   │   └── robot_logo.svg
+│   │   ├── robot_logo.svg
+│   │   └── robot_logo.svg.license
 │   ├── ico.jpg
+│   ├── ico.jpg.license
 │   ├── icone.ico
+│   ├── icone.ico.license
 │   ├── logo_projet.svg
+│   ├── logo_projet.svg.license
 │   ├── logo_projet2.png
-│   └── logo_projet2.svg
+│   ├── logo_projet2.png.license
+│   ├── logo_projet2.svg
+│   └── logo_projet2.svg.license
 ├── tests
 │   ├── core
 │   │   ├── __init__.py
@@ -182,11 +203,15 @@ abb-rws-client-python-rw6
 │   │   │   ├── architecture_api.txt
 │   │   │   └── robot_controller_return_code.txt
 │   │   ├── abb_rws_api_full.json
+│   │   ├── abb_rws_api_full.json.license
 │   │   ├── abb_rws_api_full.md
 │   │   ├── routes_list.json
+│   │   ├── routes_list.json.license
 │   │   └── scrape.py
+│   ├── annotate_missing_copyright.py
 │   ├── README.fr.md
 │   └── README.md
+├── CITATION.cff
 ├── LICENSE
 ├── mkdocs.yml
 ├── pixi.lock
@@ -194,4 +219,6 @@ abb-rws-client-python-rw6
 ├── pyproject.toml
 ├── README.fr.md
 ├── README.md
-└── structure_repo.txt
+├── reuse.toml
+├── rws_structure.html
+└── rws_structure.txt

@@ -1,0 +1,33 @@
+# SPDX-FileCopyrightText: 2026 Clément Racinet
+#
+# SPDX-License-Identifier: MIT
+
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+type: software
+title: "ABB RWS6 Python Client"
+abstract: >-
+  Python client for the ABB Robot Web Services (RWS) interface of
+  controllers running RobotWare 6 (RW6). It provides low-level RWS
+  endpoint wrappers and a high-level API for variables, modules,
+  execution control, I/O signals and subscriptions.
+authors:
+  - family-names: Racinet
+    given-names: Clément
+    orcid: "https://orcid.org/0009-0007-3547-4803"
+    # affiliation: "..."
+version: "1.2026.12.23"
+date-released: "2026-12-23"
+license: MIT
+repository-code: "https://gitlab.com/robothub/abb-rws-client-python-rw6"
+identifiers:
+  - type: swh
+    value: "swh:1:dir:01f17118b76db8957ad2ee78d2291de4b4f44aab"
+    description: "Software Heritage archived source tree"
+keywords:
+  - ABB
+  - RobotWare 6
+  - Robot Web Services
+  - RWS
+  - robotics
+  - Python
