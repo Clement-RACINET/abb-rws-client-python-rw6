@@ -116,6 +116,8 @@ reportImplicitOverride = "none"
 reportUnknownMemberType = "none"
 reportUnusedCallResult  = "none"
 
+[tool.ty.environment]
+python = ".pixi/envs/dev"
 
 # ── py-init-tools ──────────────────────────────────────────────────────────
 [tool.py-init-tools]

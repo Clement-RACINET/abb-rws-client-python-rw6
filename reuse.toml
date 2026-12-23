@@ -68,7 +68,10 @@ SPDX-License-Identifier = "MIT"
 path = [
     "examples/**",
     "utils/scraping/**",
+    "ruff.toml",
+    ".py-init-tools/**",
 ]
+
 precedence = "override"
 SPDX-FileCopyrightText = "2026 Clément RACINET"
 SPDX-License-Identifier = "MIT"
