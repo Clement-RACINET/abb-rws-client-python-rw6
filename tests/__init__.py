@@ -1,6 +1,6 @@
 # SPDX-FileCopyrightText: 2026 C. RACINET
 #
-# SPDX-License-Identifier: X11
+# SPDX-License-Identifier: MIT
 
 # tests/__init__.py
 # Package marker — do not add imports here.

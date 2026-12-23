@@ -1,6 +1,6 @@
 # SPDX-FileCopyrightText: 2026 C. RACINET
 #
-# SPDX-License-Identifier: X11
+# SPDX-License-Identifier: MIT
 
 # examples/01/example_ping.py
 """Example 01 — Ping: verify connectivity and read controller state.

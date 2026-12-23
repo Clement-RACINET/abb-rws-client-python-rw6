@@ -1,6 +1,6 @@
 # SPDX-FileCopyrightText: 2026 C. RACINET
 #
-# SPDX-License-Identifier: X11
+# SPDX-License-Identifier: MIT
 
 # abb_rws_client/core/logger.py
 """Centralised logging configuration for abb_rws_client_python_rw6.

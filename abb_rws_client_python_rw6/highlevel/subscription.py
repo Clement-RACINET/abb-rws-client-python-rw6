@@ -1,6 +1,6 @@
 # SPDX-FileCopyrightText: 2026 C. RACINET
 #
-# SPDX-License-Identifier: X11
+# SPDX-License-Identifier: MIT
 
 # abb_rws_client_python_rw6/highlevel/subscription.py
 """High-level RWS subscription management for ABB RobotWare 6.

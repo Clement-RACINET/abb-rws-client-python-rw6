@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: 2026 Clément RACINET
+#
+# SPDX-License-Identifier: MIT
+
 # abb_rws_client_python_rw6/rws/ctrl/__init__.py
 """Public re-exports for the rws/ctrl package.
 

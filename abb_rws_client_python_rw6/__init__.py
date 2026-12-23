@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: 2026 Clément RACINET
+#
+# SPDX-License-Identifier: MIT
+
 # abb_rws_client_python_rw6/__init__.py
 """Async Python client for ABB Robot Web Services (RobotWare 6).
 

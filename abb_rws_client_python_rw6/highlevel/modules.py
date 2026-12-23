@@ -1,6 +1,6 @@
 # SPDX-FileCopyrightText: 2026 C. RACINET
 #
-# SPDX-License-Identifier: X11
+# SPDX-License-Identifier: MIT
 
 # abb_rws_client/highlevel/modules.py
 """High-level RAPID module load/unload for ABB RWS RobotWare 6.
